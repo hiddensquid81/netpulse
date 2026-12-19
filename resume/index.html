@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, nosnippet">
+  <meta name="referrer" content="no-referrer">
+  <meta name="theme-color" content="#10152c">
+  <title>IT Support &amp; Cybersecurity | Résumé</title>
+  <style>
+    :root {
+      --navy: #10152c;
+      --teal: #00705e;
+      --muted: #45536b;
+      --rule: #d8dfeb;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+      color: var(--navy);
+      background-color: #fff;
+      line-height: 1.6;
+    }
+    * { box-sizing: border-box; }
+    body, h1, h2, h3, p { margin: 0; }
+    [hidden] { display: none !important; }
+    header { background: var(--navy); color: white; }
+    .wrapper { width: min(62rem, 88%); margin-inline: auto; }
+    .tools, .actions, .brand, .action {
+      display: flex;
+      align-items: center;
+      gap: .65rem;
+    }
+    .tools {
+      justify-content: space-between;
+      flex-wrap: wrap;
+      padding-block: 1.5rem;
+      border-bottom: 1px solid #313855;
+    }
+    .brand { font: bold 1.15rem/1.5 ui-monospace, "Liberation Mono", monospace; }
+    .action {
+      color: white;
+      font-family: inherit;
+      font-size: .94rem;
+      font-weight: 600;
+      line-height: 1.2;
+      text-decoration: none;
+      border: 1px solid #697395;
+      background: none;
+      cursor: pointer;
+      min-height: 44px;
+      padding: .65rem 1rem;
+      border-radius: 6px;
+      justify-content: center;
+    }
+    button.action { border-color: #83f5cf; color: var(--navy); background: #83f5cf; }
+    .action:hover { border-color: white; color: var(--navy); background-color: white; }
+    .action:focus-visible { outline: 3px solid #ffe397; outline-offset: 5px; }
+    .intro { padding-block: clamp(2.2rem, 5vw, 4rem); }
+    h2, .label {
+      font: bold .89rem/1.5 ui-monospace, "SFMono-Regular", "Liberation Mono", monospace;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--teal);
+    }
+    .label { color: #83f5cf; }
+    h1 {
+      font-size: clamp(2.1rem, 5.3vw, 3.9rem);
+      line-height: 1.09;
+      letter-spacing: -.046em;
+      text-wrap: balance;
+      margin: .68rem 0 1.25rem;
+    }
+    .intro p:last-child {
+      color: #d8dff3;
+      font-size: clamp(1.06rem, 1.8vw, 1.22rem);
+      max-width: 68ch;
+    }
+    section {
+      padding-block: clamp(2rem, 4vw, 3rem);
+      display: grid;
+      grid-template-columns: 24% minmax(0, 1fr);
+      column-gap: 3%;
+    }
+    section + section { border-top: 1px solid var(--rule); }
+    h2 { padding-top: .25rem; }
+    h3 { font-size: 1.32rem; line-height: 1.3; letter-spacing: -.025em; }
+    .employer { color: var(--teal); font-weight: 600; margin-top: .22rem; }
+    article + article { margin-top: 1.75rem; }
+    article p:not(.employer), ul { margin: .52rem 0 0; color: var(--muted); font-size: 1.0625rem; }
+    ul { padding-inline-start: 1.22rem; }
+    li + li { margin-top: .26rem; }
+    li::marker { color: var(--teal); }
+    .print-url { display: none; }
+    @media (max-width: 760px) {
+      section { grid-template-columns: 1fr; row-gap: 1.2rem; }
+      h2 { padding-top: 0; }
+      h3 { font-size: 1.2rem; }
+      .tools { padding-block: 1.1rem; gap: 1rem; }
+      .action { font-size: .9rem; padding: .7rem .82rem; }
+    }
+    @media (max-width: 560px) {
+      .wrapper { width: 89%; }
+      .actions { width: 100%; gap: .48rem; flex-wrap: wrap; }
+      .action { padding: .64rem .4rem; flex: auto; gap: .4rem; }
+    }
+    @page { margin: 0.57in 0.62in; }
+    @media print {
+      :root { font-size: 10.4pt; line-height: 1.34; }
+      .wrapper { width: 100%; }
+      .actions, .brand svg, .label { display: none; }
+      header { background: white; color: #111829; }
+      .brand { font-size: 10pt; }
+      .tools { padding: 0 0 .45rem; border-bottom: 1pt solid var(--teal); }
+      .intro { padding-block: 1rem .56rem; }
+      .intro p:last-child, article p:not(.employer), ul {
+        max-width: none;
+        font-size: 1rem;
+        color: #273144;
+      }
+      .print-url { display: inline; font-size: .92rem; }
+      h1 { font-size: 2.05rem; margin: 0 0 .44rem; }
+      h2 { font-size: .85rem; letter-spacing: .05em; padding-top: .13rem; break-after: avoid; }
+      section { padding: .93rem 0; grid-template-columns: 19% 1fr; column-gap: 2%; }
+      section:first-of-type { border-top: 1px solid var(--rule); }
+      h3 { font-size: 1.13rem; }
+      article { break-inside: avoid; }
+      article + article { margin-top: .77rem; }
+      .employer { margin-top: .05rem; }
+      article p:not(.employer), ul { margin-top: .24rem; }
+      li + li { margin-top: .16rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrapper">
+      <div class="tools">
+        <div class="brand">
+          <svg viewBox="0 0 26 24" width="31" height="28" aria-hidden="true">
+            <path fill="#83f5cf" d="M0 11h6V7h2V3h2V1h2v7h2v6h2v-4h2V7h2v4h6v3h-7v3h-2v5h-3v-4h-2v-6h-2V9H9v5H0z"/>
+          </svg>
+          netpulse.ca
+        </div>
+        <div class="actions">
+          <a class="action" href="https://tryhackme.com/p/hiddensquid81" rel="noopener noreferrer" target="_blank">TryHackMe profile</a>
+          <button type="button" class="action" hidden id="print">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 8V3h12v5M6 17H2V8h20v9h-4M6 14h12v7H6zM17 11h2"/>
+            </svg>
+            Print / Save PDF
+          </button>
+        </div>
+        <span class="print-url">tryhackme.com/p/hiddensquid81</span>
+      </div>
+
+      <!-- Add your name or contact details here only if you want them to be public. -->
+      <div class="intro">
+        <p class="label">Résumé</p>
+        <h1>IT support &amp; cybersecurity</h1>
+        <p>I provide IT support and maintain radio systems for the Government of Canada. After more than four years working on fibre and DSL networks, I’m building on that experience through hands-on cybersecurity training and a Raspberry Pi lab.</p>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrapper">
+    <section>
+      <h2>Work experience</h2>
+      <div>
+        <article>
+          <h3>Help Desk Technician</h3>
+          <p class="employer">Government of Canada · Current role</p>
+          <ul>
+            <li>Provide frontline IT support and troubleshoot tactical and commercial radio systems.</li>
+            <li>Deploy and maintain radio equipment for federal users.</li>
+            <li>Delivered briefings on cybersecurity and operational security (OPSEC) to military personnel preparing for deployments to high-risk environments.</li>
+          </ul>
+        </article>
+        <article>
+          <h3>Telecom Technician</h3>
+          <p class="employer">Bell Canada · 4+ years</p>
+          <p>Installed and repaired fibre optic and DSL connections for homes and businesses. Diagnosed faults in physical network infrastructure and worked directly with customers to restore service.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Home lab &amp; projects</h2>
+      <div>
+        <article>
+          <h3>Network storage and DNS filtering</h3>
+          <p>Built a Raspberry Pi NAS to host Plex and a private cloud. Configured AdGuard Home on Raspberry Pi to block ads and trackers across the network.</p>
+        </article>
+        <article>
+          <h3>Security research</h3>
+          <p>Established a reverse shell during a controlled local network exercise. Built proof-of-concept projects on my own hardware in an isolated lab to study clipboard hijacking, USB keyboard emulation, keylogging and 2.4 GHz interference.</p>
+        </article>
+        <article>
+          <h3>Web development</h3>
+          <p>Built netpulse.ca with HTML and CSS. I host the site on GitHub Pages.</p>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Security training</h2>
+      <div>
+        <article>
+          <h3>Offensive and defensive security</h3>
+          <p>Reached the Gold tier on TryHackMe through red and blue team labs. I’m studying penetration testing, reverse engineering and radio frequency security while building a Raspberry Pi cyber range for attack and defence exercises.</p>
+        </article>
+        <article>
+          <h3>Wireless and physical security</h3>
+          <p>Practised wireless audits in test environments with the WiFi Pineapple, Flipper Zero, BleShark, Nano, M5Stack and Cardputer. Studied non-destructive lock testing through single-pin picking, raking, shimming and Lishi decoding.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <script>
+    const printButton = document.getElementById('print');
+    printButton.hidden = false;
+    printButton.addEventListener('click', () => window.print());
+  </script>
+</body>
+</html>
