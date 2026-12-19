@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84 70" shape-rendering="crispEdges">
+  <style>
+    @keyframes blink {0%,43%,47%,100%{transform:scaleY(1)}44%,46%{transform:scaleY(.12)}}
+    @media (prefers-reduced-motion:no-preference){#eyes{transform-origin:36px 24px;animation:blink 5s infinite}}
+  </style>
+  <!-- Monitor housing and vents -->
+  <path fill="#090b21" d="M15 2h47v1h3v2h2v3h2v34h-2v3h-3v2H19v-1h-4v-2h-2v-2h-2V6h1V4h3z"/>
+  <path fill="#8d829c" d="M18 5h45v2h2v3h2v31h-2v2h-3v2H18z"/>
+  <path fill="#b4a6b2" d="M59 5h4v2h2v3h2v9h-1v11h-3v6h-4z"/>
+  <path fill="#524f70" d="M63 29h2v2h-2zm0 4h2v2h-2zm0 4h2v2h-2zM55 5h5v2h2v35h-2v2h-5z"/>
+  <path fill="#fff5d7" d="M16 4h41v1h2v2h1v34h-2v2H15v-2h-2V7h1V5h2z"/>
+  <path fill="#e5d7c4" d="M16 7h42v33h-2v2H15V8h1z"/>
+  <path fill="#bbabb1" d="M58 6h1v1h1v34h-2v2H15v-2h41v-2h2z"/>
+  <path fill="#fff4ce" d="M16 36h40v1H16z"/>
+  <!-- Inset bezel and CRT glass -->
+  <path fill="#fff6de" d="M18 8h36v2h2v24h-2v2H18v-2h-2V10h2z"/>
+  <path fill="#70647b" d="M18 8h36v1h2v24h-2v2H18v-2h-2V10h2z"/>
+  <path fill="#a698a3" d="M54 10h2v23h-2v2H18v-2h2v-1h34z"/>
+  <path fill="#0b1028" d="M21 10h30v1h2v2h1v18h-2v2H20v-1h-2V13h1v-2h2z"/>
+  <path fill="#123035" d="M21 13h30v1h1v16h-2v1H22v-1h-2V15h1z"/>
+  <path fill="#1b3a3d" d="M22 13h22v1H31v1h-3v1h-2v2h-2v3h-2v3h-2v-9h2z"/>
+  <path fill="#386264" d="M22 14h5v1h-4v1h-1v3h-1v-4h1z"/>
+  <path fill="none" stroke="#114747" stroke-opacity=".53" d="M22 16h28M21 19h30M21 22h30M21 25h30M21 28h30"/>
+  <g fill="#71ffbb">
+    <path id="eyes" d="M29 17h3v6h-3zm11 0h3v6h-3z"/>
+    <path d="M30 25h3v2h6v-2h3v2h-2v2h-8v-2h-2z"/>
+  </g>
+  <path fill="#fb9399" d="M25 24h4v2h-4zm18 0h4v2h-4z"/>
+  <path fill="#655b74" d="M18 37h6v2h-6zm29 0h8v3h-8z"/>
+  <path fill="#6affae" d="M48 37h5v2h-5z"/>
+  <!-- Computer base -->
+  <path fill="#0b0c21" d="M16 43h50v3h4v2h2v8h-2v2h-4v1H12v-2H9V46h3v-2h4z"/>
+  <path fill="#766e8c" d="M13 46h50v1h5v2h2v6h-3v1H13z"/>
+  <path fill="#b3a8b3" d="M12 46h50v1h2v9H11v-9h1z"/>
+  <path fill="#e2d3c2" d="M11 47h51v7H11z"/>
+  <path fill="#fff5d7" d="M12 46h50v2H11v-1h1z"/>
+  <path fill="#4e4867" d="M15 49h2v4h-2zm4 0h2v4h-2zm4 0h2v4h-2zm4 0h2v4h-2zm13 0h19v3H40z"/>
+  <path fill="#15132e" d="M42 49h16v2H42z"/>
+  <path fill="#f8ab83" d="M33 50h3v2h-3z"/>
+  <!-- Cord, keyboard and mouse -->
+  <path stroke="#0b0c24" stroke-width="2" fill="none" d="M71 51h6v1h2v3h-2v1h-5v1h-2v4"/>
+  <path fill="#080b23" d="M11 56h48v2h2v3h2v6h-2v1H6v-1H4v-5h2v-2h2v-2h3zM69 59h7v2h2v2h2v4H66v-5h1v-2h2z"/>
+  <path fill="#887c99" d="M6 63h55v3H6zm62 0h10v2H68z"/>
+  <path fill="#f4e4c8" d="M12 58h46v2h1v2h2v2H6v-1h2v-2h2v-2h2zM69 61h6v1h1v1h-8v-1h1z"/>
+  <path fill="#96899c" d="M13 59h43v1H13zm-2 2h45v1H11zm4 2h28v1H15zm33 0h10v1H48z"/>
+  <path fill="#ffefcd" d="M15 59h1v3h-1zm5 0h1v3h-1zm5 0h1v3h-1zm5 0h1v3h-1zm5 0h1v3h-1zm5 0h1v3h-1zm5 0h2v3h-2zm6 0h1v3h-1z"/>
+</svg>
